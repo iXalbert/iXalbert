@@ -1,4 +1,6 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:011627,50:0B2545,100:1D3557&height=140&section=header&text=Albert%20Rosca&fontSize=46&fontColor=D6DEEB&animation=fadeIn&fontAlignY=38&desc=4th%20Year%20CTI%20Student%20@%20UPT%20%7C%20Software%20%26%20Hardware%20Enthusiast&descSize=17&descAlignY=62&descColor=82AAFF"/> </p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:011627,50:0B2545,100:1D3557&amp;height=140&amp;section=header&amp;text=Albert%20Rosca&amp;fontSize=46&amp;fontColor=D6DEEB&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=4th%20Year%20CTI%20Student%20@%20UPT%20%7C%20Software%20%26%20Hardware%20Enthusiast&amp;descSize=17&amp;descAlignY=62&amp;descColor=82AAFF" alt="Albert Rosca Header" />
+</p>
 
 <p align="center"> <a href="https://www.linkedin.com/in/rosca-albert-68bba3336/"> <img src="https://img.shields.io/badge/LinkedIn-0B2545?style=for-the-badge&logo=linkedin&logoColor=82AAFF" alt="LinkedIn"/> </a> <a href="https://www.instagram.com/ixalbert/"> <img src="https://img.shields.io/badge/Instagram-0B2545?style=for-the-badge&logo=instagram&logoColor=F78C6C" alt="Instagram"/> </a> <a href="mailto:roscaalbert123@gmail.com"> <img src="https://img.shields.io/badge/Email-0B2545?style=for-the-badge&logo=gmail&logoColor=EF5350" alt="Email"/> </a> <a href="https://github.com/iXalbert"> <img src="https://img.shields.io/badge/GitHub-0B2545?style=for-the-badge&logo=github&logoColor=D6DEEB" alt="GitHub"/> </a> </p>
 
